@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8D0A98442D5BC77600451856 /* StreamVideo in Frameworks */ = {isa = PBXBuildFile; productRef = 8D0A98432D5BC77600451856 /* StreamVideo */; };
+		8D0A98462D5BC77600451856 /* StreamVideoUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8D0A98452D5BC77600451856 /* StreamVideoUIKit */; };
+		8D0A984C2D5BDD5000451856 /* Fakery in Frameworks */ = {isa = PBXBuildFile; productRef = 8D0A984B2D5BDD5000451856 /* Fakery */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8D0A982A2D5BC62200451856 /* GetStream.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GetStream.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +42,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8D0A98442D5BC77600451856 /* StreamVideo in Frameworks */,
+				8D0A98462D5BC77600451856 /* StreamVideoUIKit in Frameworks */,
+				8D0A984C2D5BDD5000451856 /* Fakery in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +87,9 @@
 			);
 			name = GetStream;
 			packageProductDependencies = (
+				8D0A98432D5BC77600451856 /* StreamVideo */,
+				8D0A98452D5BC77600451856 /* StreamVideoUIKit */,
+				8D0A984B2D5BDD5000451856 /* Fakery */,
 			);
 			productName = GetStream;
 			productReference = 8D0A982A2D5BC62200451856 /* GetStream.app */;
@@ -107,6 +119,10 @@
 			);
 			mainGroup = 8D0A98212D5BC62200451856;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8D0A98422D5BC77600451856 /* XCRemoteSwiftPackageReference "stream-video-swift" */,
+				8D0A984A2D5BDD5000451856 /* XCRemoteSwiftPackageReference "Fakery" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8D0A982B2D5BC62200451856 /* Products */;
 			projectDirPath = "";
@@ -145,20 +161,22 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = LU5BQ7N5WG;
+				DEVELOPMENT_TEAM = R84KWZDR7N;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = GetStream/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access your camera to other users can see you";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need to access your microphone so that other users can hear your voice";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.innatial.marcos.GetStream;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alvarezGarciaMarcos.GetStream;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -173,20 +191,22 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = LU5BQ7N5WG;
+				DEVELOPMENT_TEAM = R84KWZDR7N;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = GetStream/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access your camera to other users can see you";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need to access your microphone so that other users can hear your voice";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.innatial.marcos.GetStream;
+				PRODUCT_BUNDLE_IDENTIFIER = com.alvarezGarciaMarcos.GetStream;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -335,6 +355,43 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8D0A98422D5BC77600451856 /* XCRemoteSwiftPackageReference "stream-video-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/GetStream/stream-video-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.30.0;
+			};
+		};
+		8D0A984A2D5BDD5000451856 /* XCRemoteSwiftPackageReference "Fakery" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vadymmarkov/Fakery";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8D0A98432D5BC77600451856 /* StreamVideo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8D0A98422D5BC77600451856 /* XCRemoteSwiftPackageReference "stream-video-swift" */;
+			productName = StreamVideo;
+		};
+		8D0A98452D5BC77600451856 /* StreamVideoUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8D0A98422D5BC77600451856 /* XCRemoteSwiftPackageReference "stream-video-swift" */;
+			productName = StreamVideoUIKit;
+		};
+		8D0A984B2D5BDD5000451856 /* Fakery */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8D0A984A2D5BDD5000451856 /* XCRemoteSwiftPackageReference "Fakery" */;
+			productName = Fakery;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8D0A98222D5BC62200451856 /* Project object */;
 }
